@@ -29,6 +29,6 @@ Most Windows commands are supported within the Cash environment, letting you do 
 
 ## Other ways to use Cash
 
-- [Install all commands globally](#)
-- [Install a single command globally](#)
-- [Use Cash programatically](#)
+- [Install all commands globally](https://github.com/dthree/cash/wiki/Usage-|-Global)
+- [Install a single command globally](https://github.com/dthree/cash/wiki/Usage-|-Global#installing-individual-commands)
+- [Use Cash programatically](https://github.com/dthree/cash/wiki/Usage-|-Programmatic)
