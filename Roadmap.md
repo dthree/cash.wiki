@@ -26,7 +26,7 @@ This roadmap is in the Wiki so that you can add in suggestions as to the most im
 - lsblk :+1: 
 - uname :+1: 
 - uniq :+1: :+1:
-- find :+1: :+1: +1:
+- find :+1: :+1: :+1:
 - touch :+1:
 - rmdir
 - free
