@@ -16,7 +16,7 @@ This roadmap is in the Wiki so that you can add in suggestions as to the most im
 - ifconfig :+1: :+1: :+1: :+1:
 - awk :+1: :+1: :+1: :+1: :+1:
 - ln :+1: :+1: :+1: :+1:
-- clear :+1:
+- clear :+1: :+1:
 - wget :+1: :+1:
 - diff :+1: :+1:
 - service :+1:
