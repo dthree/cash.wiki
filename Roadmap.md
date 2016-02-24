@@ -36,7 +36,6 @@ This roadmap is in the Wiki so that you can add in suggestions as to the most im
 - top
 - passwd
 - locate
-- tmux
+- tmux :+1:
 - git :+1: :+1:
 - wc :+1: :+1: :+1:
-- 
