@@ -10,9 +10,9 @@ This roadmap is in the Wiki so that you can add in suggestions as to the most im
 
 - history :+1: :+1: :+1: 
 - which :+1: :+1: :+1: :+1: 
-- curl :+1: :+1: :+1: :+1: 
+- curl :+1: :+1: :+1: :+1: :+1:  
 - wget :+1:
-- chmod :+1: :+1: 
+- chmod :+1: :+1: :+1:  
 - ifconfig :+1:
 - sed :+1: :+1: :+1: 
 - awk :+1: :+1: 
@@ -29,7 +29,7 @@ This roadmap is in the Wiki so that you can add in suggestions as to the most im
 - passwd
 - whereis :+1: 
 - tail :+1: 
-- ping
+- ping :+1: 
 - lsblk :+1: 
 - uname :+1: 
 - locate
