@@ -10,7 +10,7 @@ This roadmap is in the Wiki so that you can add in suggestions as to the most im
 
 - history :+1: :+1: :+1: 
 - which :+1: :+1: :+1: :+1: 
-- curl :+1: :+1: :+1: :+1: :+1:  
+- curl :+1: :+1: :+1: :+1: :+1: :+1:  
 - wget :+1:
 - chmod :+1: :+1: :+1:  
 - ifconfig :+1:
