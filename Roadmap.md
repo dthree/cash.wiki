@@ -39,4 +39,5 @@ This roadmap is in the Wiki so that you can add in suggestions as to the most im
 - locate
 - tmux
 - git :+1:
+- wc :+1: 
 
