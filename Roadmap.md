@@ -31,11 +31,11 @@ This roadmap is in the Wiki so that you can add in suggestions as to the most im
 - free :+1: 
 - df
 - cal
-- xargs :+1:
+- xargs :+1: :+1:
 - ps 
 - top
 - passwd
 - locate
 - tmux
 - git :+1: :+1:
-- wc :+1: :+1:
+- wc :+1: :+1: :+1:
