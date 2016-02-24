@@ -10,9 +10,9 @@ This roadmap is in the Wiki so that you can add in suggestions as to the most im
 
 - curl :+1: :+1: :+1: :+1: :+1: :+1: :+1:
 - which :+1: :+1: :+1: :+1: :+1:
+- sed :+1: :+1: :+1: :+1: 
 - history :+1: :+1: :+1: 
 - chmod :+1: :+1: :+1:  
-- sed :+1: :+1: :+1: :+1: 
 - ifconfig :+1:
 - awk :+1: :+1: 
 - ln :+1: :+1: 
