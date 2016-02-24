@@ -32,3 +32,5 @@ This roadmap is in the Wiki so that you can add in suggestions as to the most im
 - ping
 - lsblk :+1: 
 - uname :+1: 
+- locate
+- ln
