@@ -11,6 +11,7 @@ This roadmap is in the Wiki so that you can add in suggestions as to the most im
 - history :+1: :+1:
 - sed :+1:
 - awk :+1:
+- which :+1:
 - rmdir
 - free
 - df
