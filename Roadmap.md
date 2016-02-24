@@ -17,18 +17,18 @@ This roadmap is in the Wiki so that you can add in suggestions as to the most im
 - df
 - cal
 - find
-- diff
+- diff :+1:
 - xargs
-- service
+- service :+1:
 - ps
 - top
-- chmod
+- chmod :+1:
 - passwd
-- ifconfig
+- ifconfig :+1:
 - whereis
 - tail
 - ping
-- wget
-- curl :+1:
+- wget :+1:
+- curl :+1: :+1:
 - lsblk
 - uname
