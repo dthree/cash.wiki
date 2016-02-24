@@ -13,27 +13,28 @@ This roadmap is in the Wiki so that you can add in suggestions as to the most im
 - sed :+1: :+1: :+1: :+1: 
 - history :+1: :+1: :+1: 
 - chmod :+1: :+1: :+1:  
-- ifconfig :+1:
-- awk :+1: :+1: 
+- ifconfig :+1: :+1:
+- awk :+1: :+1: :+1:
 - ln :+1: :+1: 
 - wget :+1:
 - diff :+1:
 - service :+1:
 - whereis :+1: 
-- tail :+1: 
+- tail :+1: :+1:
 - ping :+1: 
 - lsblk :+1: 
 - uname :+1: 
 - uniq :+1: 
+- find :+1:
+- touch :+1:
 - rmdir
 - free
 - df
 - cal
-- find
 - xargs
 - ps 
 - top
 - passwd
 - locate
 - tmux
-- touch
+
