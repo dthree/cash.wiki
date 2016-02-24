@@ -15,12 +15,12 @@ This roadmap is in the Wiki so that you can add in suggestions as to the most im
 - chmod :+1: :+1: :+1: :+1: :+1: :+1:
 - ifconfig :+1: :+1: :+1: :+1:
 - awk :+1: :+1: :+1: :+1:
-- ln :+1: :+1: :+1: :+1:
+- ln :+1: :+1: :+1: :+1: :+1: 
 - clear :+1:
-- wget :+1:
+- wget :+1: :+1: 
 - diff :+1: :+1:
 - service :+1:
-- whereis :+1: 
+- whereis :+1: :+1: 
 - tail :+1: :+1: :+1: :+1: :+1:
 - ping :+1: 
 - lsblk :+1: 
@@ -37,5 +37,5 @@ This roadmap is in the Wiki so that you can add in suggestions as to the most im
 - passwd
 - locate
 - tmux
-- git :+1: :+1:
+- git :+1: :+1: :+1: 
 - wc :+1: :+1:
