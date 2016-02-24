@@ -1,6 +1,6 @@
 # Roadmap
 
-As the Cash community grows, we hope to build a strong teams of contributors adding new commands and fine-tuning the functionality of existing commands. 
+As the Cash community grows, we hope to build a strong team of contributors adding new commands and fine-tuning the functionality of existing commands. 
 
 Due to its modularity, Cash is simple to contribute to and permits a lot of parallel contributions.
 
