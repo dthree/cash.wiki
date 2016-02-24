@@ -34,3 +34,4 @@ This roadmap is in the Wiki so that you can add in suggestions as to the most im
 - uname :+1: 
 - locate
 - ln
+- tmux (too much to ask?)
