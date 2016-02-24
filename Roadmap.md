@@ -33,7 +33,7 @@ This roadmap is in the Wiki so that you can add in suggestions as to the most im
 - lsblk :+1: 
 - uname :+1: 
 - locate
-- ln :+1: 
+- ln :+1: :+1: 
 - tmux
 - touch
 - uniq :+1: 
