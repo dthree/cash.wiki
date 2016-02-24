@@ -10,20 +10,20 @@ This roadmap is in the Wiki so that you can add in suggestions as to the most im
 
 - curl :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: 
 - which :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1:
-- sed :+1: :+1: :+1: :+1: :+1: :+1: :+1: 
+- sed :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: 
 - history :+1: :+1: :+1: :+1: :+1: :+1:
 - chmod :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: 
 - ifconfig :+1: :+1: :+1: :+1:
 - awk :+1: :+1: :+1: :+1: :+1: :+1: 
 - ln :+1: :+1: :+1: :+1:
 - clear :+1: :+1:
-- wget :+1: :+1: :+1:
-- diff :+1: :+1: :+1: :+1:
+- wget :+1: :+1: :+1: :+1: 
+- diff :+1: :+1: :+1: :+1: :+1: 
 - service :+1:
 - whereis :+1: 
 - tail :+1: :+1: :+1: :+1: :+1: :+1: :+1: 
 - ping :+1: 
-- lsblk :+1: 
+- lsblk :+1: :+1: 
 - uname :+1: 
 - uniq :+1: :+1: :+1: :+1:
 - find :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1:
@@ -36,6 +36,6 @@ This roadmap is in the Wiki so that you can add in suggestions as to the most im
 - top
 - passwd
 - locate
-- tmux :+1:
-- git :+1: :+1:
-- wc :+1: :+1: :+1:
+- tmux :+1: :+1: 
+- git :+1: :+1: :+1: 
+- wc :+1: :+1: :+1: :+1: 
