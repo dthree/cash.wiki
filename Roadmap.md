@@ -22,7 +22,7 @@ This roadmap is in the Wiki so that you can add in suggestions as to the most im
 - uniq :+1: :+1: :+1: :+1:
 - ln :+1: :+1: :+1: :+1: :+1:
 - wc :+1: :+1: :+1: :+1: 
-- git :+1: :+1: :+1: 
+- git :+1: :+1: :+1: :+1: 
 - clear :+1: :+1: :+1: :+1: :+1:
 - lsblk :+1: :+1: 
 - xargs :+1: :+1: :+1:
@@ -34,6 +34,7 @@ This roadmap is in the Wiki so that you can add in suggestions as to the most im
 - free :+1: 
 - df :+1:
 - rmdir :+1:
+- atom :+1: 
 - cal
 - ps 
 - top
