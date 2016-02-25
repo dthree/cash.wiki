@@ -19,18 +19,18 @@ This roadmap is in the Wiki so that you can add in suggestions as to the most im
 - wget :+1: :+1: :+1: :+1: :+1: :+1:
 - diff :+1: :+1: :+1: :+1: :+1: 
 - ifconfig :+1: :+1: :+1: :+1:
-- uniq :+1: :+1: :+1: :+1:
-- ln :+1: :+1: :+1: :+1: :+1:
-- wc :+1: :+1: :+1: :+1: 
+- uniq :+1: :+1: :+1: :+1: :+1:
+- ln :+1: :+1: :+1: :+1: :+1: :+1:
+- wc :+1: :+1: :+1: :+1: :+1:
 - git :+1: :+1: :+1: :+1: 
-- clear :+1: :+1: :+1: :+1: :+1: :+1: :+1: 
+- clear :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1:
 - lsblk :+1: :+1: 
 - xargs :+1: :+1: :+1:
 - tmux :+1: :+1: 
 - service :+1:
 - whereis :+1: 
 - ping :+1: 
-- uname :+1: 
+- uname :+1: :+1:
 - free :+1: 
 - df :+1:
 - rmdir :+1:
