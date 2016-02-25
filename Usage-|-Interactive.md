@@ -25,7 +25,7 @@ To exit from this environment use the `exit` or `quit` commands.
 
 ## Windows integration
 
-Most Windows commands are supported within the Cash environment, letting you do fancy things such as piping between Windows and Linux-flavored commands. If a command you use doesn't seem to be supported, do a Pull Request [and add it to this list](https://github.com/vorpaljs/cash/blob/master/commands.json#L32).
+Most Windows commands are supported within the Cash environment, letting you do fancy things such as piping between Windows and Linux-flavored commands. If a command you use doesn't seem to be supported, do a Pull Request [and add it to this list](https://github.com/dthree/cash/blob/master/commands.json#L32).
 
 ## Other ways to use Cash
 
