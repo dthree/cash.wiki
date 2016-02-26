@@ -8,7 +8,7 @@ Due to its modularity, Cash is simple to contribute to and permits a lot of para
 
 This roadmap is in the Wiki so that you can add in suggestions as to the most important commands to implement first. Feel free to add additional commands. To "upvote" the priority on a command, add an additional :+1: to the right of the command. Commands with the most +1s will get the most attention. *One +1 per person per command, please.*
 
-- curl :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1:  (+7 more)
+- curl :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1:  (+8 more)
 - chmod :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: 
 - find :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: 
 - which :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1:
@@ -19,7 +19,7 @@ This roadmap is in the Wiki so that you can add in suggestions as to the most im
 - wget :+1: :+1: :+1: :+1: :+1: :+1: :+1:
 - diff :+1: :+1: :+1: :+1: :+1: :+1: 
 - ifconfig :+1: :+1: :+1: :+1:
-- uniq :+1: :+1: :+1: :+1: :+1:
+- uniq :+1: :+1: :+1: :+1: :+1: :+1: 
 - ln :+1: :+1: :+1: :+1: :+1: :+1:
 - wc :+1: :+1: :+1: :+1: :+1:
 - git :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: 
@@ -29,7 +29,7 @@ This roadmap is in the Wiki so that you can add in suggestions as to the most im
 - tmux :+1: :+1: 
 - service :+1:
 - whereis :+1: 
-- ping :+1: 
+- ping :+1: :+1: 
 - uname :+1: :+1:
 - free :+1: 
 - df :+1:
