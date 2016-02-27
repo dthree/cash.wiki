@@ -32,16 +32,20 @@ const dir = cash('ls -lah');
 
 ##### With template literals
 
-`cash ``echo hello``;`
+```js
+cash `echo hello`;
+```
 
 You can make use of ES2015 [template literals](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals) for a flowing, script-like syntax:
 
+```js
 const out = require('cash') `
   cp -R ./src ./dest
   ls | grep *-spec.js | cat
   rm ./specResults.html 
   echo done!
 `;
+```
 
 All commands are executed synchronously and stdout is suppressed and returned upon command completion.
 
