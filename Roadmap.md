@@ -47,5 +47,5 @@ This roadmap is in the Wiki so that you can add in suggestions as to the most im
 
 ## Newly implemented
 
-- clear - shout out to @safinn!
+- clear - shout out to [@safinn](https://github.com/safinn)!
 
