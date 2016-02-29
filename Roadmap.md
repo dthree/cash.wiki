@@ -44,7 +44,7 @@ This roadmap is in the Wiki so that you can add in suggestions as to the most im
 - vim :+1:
 - halt
 - env :+1: 
-- open :+1:
+- open :+1: :+1:
 - rsync :+1:
 
 ## Newly implemented
