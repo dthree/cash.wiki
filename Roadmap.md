@@ -24,7 +24,7 @@ This roadmap is in the Wiki so that you can add in suggestions as to the most im
 - wc :+1: :+1: :+1: :+1: :+1:
 - git :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1:
 - lsblk :+1: :+1:
-- xargs :+1: :+1: :+1: :+1: :+1:
+- xargs :+1: :+1: :+1: :+1: :+1: :+1: 
 - tmux :+1: :+1:
 - service :+1: :+1:
 - whereis :+1: :+1: :+1:
