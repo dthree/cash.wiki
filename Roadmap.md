@@ -42,7 +42,7 @@ This roadmap is in the Wiki so that you can add in suggestions as to the most im
 - top
 - passwd
 - locate
-- vim :+1:
+- vim :+1: :+1:
 - halt
 - env :+1: 
 - open :+1: :+1:
