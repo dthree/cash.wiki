@@ -36,7 +36,7 @@ This roadmap is in the Wiki so that you can add in suggestions as to the most im
 - rmdir :+1: :+1: :+1:
 - atom :+1:
 - source :+1:
-- ssh
+- ssh :+1:
 - cal
 - ps :+1:
 - top
