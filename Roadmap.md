@@ -13,7 +13,6 @@ This roadmap is in the Wiki so that you can add in suggestions as to the most im
 - find :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1:
 - which :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: 
 - sed :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1:
-- tail :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1:
 - awk :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: 
 - history :+1: :+1: :+1: :+1: :+1:
 - wget :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1:
@@ -51,5 +50,7 @@ This roadmap is in the Wiki so that you can add in suggestions as to the most im
 
 ## Newly implemented
 
-- clear - shout out to [@safinn](https://github.com/safinn)!
+- clear - thanks [@safinn](https://github.com/safinn)
+- tail - thanks [@safinn](https://github.com/safinn)
+
 
