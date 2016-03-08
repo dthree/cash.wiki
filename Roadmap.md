@@ -37,7 +37,6 @@ This roadmap is in the Wiki so that you can add in suggestions as to the most im
 - open :+1: :+1:
 - vim :+1: :+1:
 - atom :+1:
-- source :+1:
 - ssh :+1:
 - env :+1: 
 - traceroute :+1:
@@ -52,5 +51,12 @@ This roadmap is in the Wiki so that you can add in suggestions as to the most im
 
 - clear - thanks [@safinn](https://github.com/safinn)
 - tail - thanks [@safinn](https://github.com/safinn)
+- head - thanks [@legien](https://github.com/legien)
+- source - thanks [@nfischer](https://github.com/nfischer)
+- export - thanks [@nfischer](https://github.com/nfischer)
+- true  - thanks [@nfischer](https://github.com/nfischer)
+- false - thanks [@nfischer](https://github.com/nfischer)
+
+
 
 
