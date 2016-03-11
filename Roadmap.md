@@ -34,7 +34,7 @@ This roadmap is in the Wiki so that you can add in suggestions as to the most im
 - service :+1: :+1:
 - free :+1: :+1:
 - du :+1: :+1: :+1: 
-- open :+1: :+1:
+- open :+1: :+1: :+1: 
 - vim :+1: :+1:
 - atom :+1:
 - ssh :+1:
