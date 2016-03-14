@@ -35,9 +35,9 @@ This roadmap is in the Wiki so that you can add in suggestions as to the most im
 - free :+1: :+1:
 - du :+1: :+1: :+1: 
 - open :+1: :+1: :+1: 
+- ssh :+1: :+1: 
 - vim :+1: :+1:
 - atom :+1:
-- ssh :+1:
 - env :+1: 
 - traceroute :+1:
 - ps :+1:
@@ -56,7 +56,6 @@ This roadmap is in the Wiki so that you can add in suggestions as to the most im
 - export - thanks [@nfischer](https://github.com/nfischer)
 - true  - thanks [@nfischer](https://github.com/nfischer)
 - false - thanks [@nfischer](https://github.com/nfischer)
-
 
 
 
