@@ -9,7 +9,7 @@ Due to its modularity, Cash is simple to contribute to and permits a lot of para
 This roadmap is in the Wiki so that you can add in suggestions as to the most important commands to implement first. Feel free to add additional commands. To "upvote" the priority on a command, add an additional :+1: to the right of the command. Commands with the most +1s will get the most attention. *One +1 per person per command, please.*
 
 - curl :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: (+25 more)
-- find :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: (+7 more)
+- find :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: (+7 more)
 - chmod :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: (+2 more)
 - sed :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: (+1 more)
 - which :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: :+1: 
@@ -56,6 +56,5 @@ This roadmap is in the Wiki so that you can add in suggestions as to the most im
 - export - thanks [@nfischer](https://github.com/nfischer)
 - true  - thanks [@nfischer](https://github.com/nfischer)
 - false - thanks [@nfischer](https://github.com/nfischer)
-
 
 
