@@ -38,11 +38,11 @@
 
 Want to make a patch or add a feature to an existing command? Here's a brief introduction to the layout:
 
-- [`src/commands`](https://github.com/vorpaljs/cash/tree/master/src/commands): Each command is implemented in a single file.
-- [`src/help`](https://github.com/vorpaljs/cash/tree/master/src/help): Each command has a help file in this directory.
-- [`src/util`](https://github.com/vorpaljs/cash/tree/master/src/util): Each utility used is implemented in a single file per method, for modularity.
-- [`test`](https://github.com/vorpaljs/cash/tree/master/test): Each command has a single test file.
-- [`src/help.js`](https://github.com/vorpaljs/cash/blob/master/src/help.js): Contains a single-line blurb per-command for the overall help.
+- [`src/commands`](https://github.com/dthree/cash/tree/master/src/commands): Each command is implemented in a single file.
+- [`src/help`](https://github.com/dthree/cash/tree/master/src/help): Each command has a help file in this directory.
+- [`src/util`](https://github.com/dthree/cash/tree/master/src/util): Each utility used is implemented in a single file per method, for modularity.
+- [`test`](https://github.com/dthree/cash/tree/master/test): Each command has a single test file.
+- [`src/help.js`](https://github.com/dthree/cash/blob/master/src/help.js): Contains a single-line blurb per-command for the overall help.
 
 1. Edit the command in the `commands` directory.
 
