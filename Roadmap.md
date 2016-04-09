@@ -51,6 +51,8 @@ This roadmap is in the Wiki so that you can add in suggestions as to the most im
 | top |:+1:|
 | traceroute |:+1:|
 | zip | :+1: |
+| column | |
+| fmt | :+1: |
 | cal| |
 
 
