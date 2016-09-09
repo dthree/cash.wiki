@@ -34,11 +34,11 @@ This roadmap is in the Wiki so that you can add in suggestions as to the most im
 | rmdir |:+1: :+1: :+1: :+1: :+1:|
 | ifconfig |:+1: :+1: :+1: :+1:|
 | ps |:+1: :+1: :+1: :+1:|
+| whereis |:+1: :+1: :+1: :+1:|
 | du |:+1: :+1: :+1: |
 | free |:+1: :+1: :+1:|
 | open |:+1: :+1: :+1: |
 | service |:+1: :+1: :+1:|
-| whereis |:+1: :+1: :+1: :+1:|
 | locate |:+1: :+1: :+1:|
 | python |:+1: :+1: :+1:|
 | zip | :+1: :+1: :+1:|
@@ -46,9 +46,9 @@ This roadmap is in the Wiki so that you can add in suggestions as to the most im
 | make |:+1: :+1:|
 | atom |:+1: :+1:|
 | env |:+1: :+1:|
+| passwd |:+1: :+1:|
 | configure |:+1:|
 | halt |:+1:|
-| passwd |:+1: :+1:|
 | top |:+1:|
 | traceroute |:+1:|
 | tee| :+1: |
