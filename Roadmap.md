@@ -41,7 +41,8 @@ This roadmap is in the Wiki so that you can add in suggestions as to the most im
 | open |:+1: :+1: :+1:|
 | python |:+1: :+1: :+1:|
 | service |:+1: :+1: :+1:|
-| zip |:+1: :+1: :+1:|
+| zip |:+1: :+1: :+1: :+1:|
+| tar |:+1: |
 | atom |:+1: :+1:|
 | env |:+1: :+1:|
 | lsblk |:+1: :+1:|
