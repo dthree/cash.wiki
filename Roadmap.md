@@ -58,6 +58,7 @@ This roadmap is in the Wiki so that you can add in suggestions as to the most im
 | cal | |
 | column | |
 | tree |:+1:|
+| lolcat |:+1:|
 
 ## Newly implemented
 
