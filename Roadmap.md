@@ -60,7 +60,7 @@ This roadmap is in the Wiki so that you can add in suggestions as to the most im
 | column | |
 | tree |:+1:|
 | lolcat |:+1:|
-| sl ([steam locomotive])(https://github.com/mtoyoda/sl)) |👍|
+| sl <a href="https://github.com/mtoyoda/sl">(steam locomotive)</a>) |👍|
 
 ## Newly implemented
 
