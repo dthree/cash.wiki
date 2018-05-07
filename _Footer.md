@@ -3,5 +3,4 @@ Kindly request
 2. \# (denotes comment)
 3. function calls (with parameters :) )
 4. date
-5. echo
-6. environment variables (foo=$USER)
+5. environment variables (foo=$USER)
