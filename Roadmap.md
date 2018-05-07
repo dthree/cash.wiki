@@ -61,6 +61,11 @@ This roadmap is in the Wiki so that you can add in suggestions as to the most im
 | tree |:+1:|
 | lolcat |:+1:|
 | sl <a href="https://github.com/mtoyoda/sl">(steam locomotive)</a> |:+1:|
+| \# (comment char) | :+1: |
+| date | :+1: |
+| if, then, else, fi | :+1: |
+| functions (with parameters) | :+1: |
+| env variables | :+1: |
 
 ## Newly implemented
 
