@@ -66,6 +66,7 @@ This roadmap is in the Wiki so that you can add in suggestions as to the most im
 | if, then, else, fi | :+1: |
 | functions (with parameters) | :+1: |
 | env variables | :+1: |
+| expect | :+1: |
 
 ## Newly implemented
 
